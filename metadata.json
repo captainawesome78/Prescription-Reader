@@ -1,0 +1,5 @@
+{
+  "name": "Prescription Reader AI",
+  "description": "An AI-powered web application that uses Gemini to transcribe handwritten doctor's prescriptions from an uploaded image, making them clear and readable.",
+  "requestFramePermissions": []
+}
